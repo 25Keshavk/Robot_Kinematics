@@ -1,0 +1,1 @@
+This code contains a comprehensive list of functions that will calculate a robot's position, direction, and needed velocity and then send the commands to the Robot. Path instructions can be given in two text files and model code is given as a template.
