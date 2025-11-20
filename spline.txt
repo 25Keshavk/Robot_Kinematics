@@ -1,0 +1,7 @@
+0 0 spline
+1 1 spline
+2 0 spline
+2 -1 spline
+1 -2 spline
+0 -1 spline
+0 0 line

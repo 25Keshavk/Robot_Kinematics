@@ -1,0 +1,5 @@
+# Each line provides 3 angles (in degrees): base_rotation, shoulder_elevation, elbow_angle
+45, 30, -15
+45, 45, 0
+30, 30, 30
+60, 20, -10
